@@ -50,3 +50,40 @@ summary{font-weight:700;cursor:pointer;font-size:1.1rem}
 .btn-sm{min-height:44px;padding:.5rem 1rem;font-size:.95rem;color:#fff!important}
 .quiet{margin-top:.2rem}
 .etsy-alt{display:inline-block;margin-left:.6em;font-size:.85em;color:inherit;opacity:.75}
+
+/* Guides and articles */
+.article-hero{background:var(--cream);padding:2.5rem 0 2rem}
+.article-hero h1{font-size:2.3rem;margin:.35rem 0 1rem}
+.crumb{font-size:.95rem;margin:0 0 1rem;color:var(--muted)}
+.crumb a{text-decoration:none;font-weight:600}
+.crumb a:hover{text-decoration:underline}
+.byline{color:var(--muted);font-size:.95rem;margin:0}
+.article-body{padding:2.5rem 0 3.5rem}
+.article-body h2{font-size:1.6rem;margin:2.1rem 0 .55rem}
+.article-body h3{font-size:1.2rem;margin:1.5rem 0 .4rem}
+.article-body p{margin:.7rem 0}
+.article-body ul,.article-body ol{padding-left:1.3rem;margin:.5rem 0 1rem}
+.article-body li{margin-bottom:.45rem}
+.article-body .signup{margin:1.2rem 0 1.8rem}
+.table-wrap{overflow-x:auto;margin:1.2rem 0}
+.article-body table{width:100%;border-collapse:collapse;font-size:.95rem}
+.article-body caption{text-align:left;font-weight:700;margin:0 0 .5rem;color:var(--green)}
+.article-body th,.article-body td{border:1px solid var(--line);padding:.65rem .75rem;text-align:left;vertical-align:top}
+.article-body th{background:var(--cream);color:var(--green)}
+.callout{background:var(--blush);border:1px solid var(--line);border-left:6px solid var(--green);border-radius:10px;padding:1.3rem 1.4rem;margin:2rem 0}
+.callout h2{font-size:1.35rem;margin:0 0 .5rem}
+.callout p:last-child{margin-bottom:0}
+.guides-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.guide-card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--green);border-radius:12px;padding:1.5rem;display:flex;flex-direction:column}
+.guide-card h2{font-size:1.35rem;margin:.25rem 0 .5rem}
+.guide-card h2 a{text-decoration:none}
+.guide-card h2 a:hover{text-decoration:underline}
+.guide-card p:last-child{margin-top:auto;padding-top:.8rem;font-weight:700}
+nav a[aria-current="page"]{text-decoration:underline}
+.related{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.related h2{font-size:1.35rem;margin:0 0 .6rem}
+.related ul{padding-left:1.2rem}
+@media (max-width:700px){
+  .guides-grid{grid-template-columns:1fr}
+  .article-hero h1{font-size:1.9rem}
+}
